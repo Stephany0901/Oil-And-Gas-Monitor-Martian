@@ -1,54 +1,42 @@
 # VLO Crack-Spread Trading Model
 
-**Data through 2026-10-27** · 1952 bars · generated 2026-10-29 03:25 UTC
+**Data through 2026-11-30** · 1974 bars · generated 2026-12-01 06:08 UTC
 
-> Long-only refinery-margin mean reversion on Valero. Buy when the de-RINs Profit Index is statistically high *and* rising; exit after three consecutive signal-free sessions. **Signal is read off the previous session’s close; the position is filled at the next morning’s open.**
+> Long-only refinery-margin mean reversion on Valero. Buy when the de-RINs Profit Index is statistically high *and* rising; exit after three consecutive signal-free sessions. **Signal is read off the previous session's close; the position is filled at the next morning's open.**
 
 ---
 
-## Live signal — 2026-10-27
+## Live signal — 2026-11-30
 
 | | |
 |---|---|
 | Signal | 🔴 short condition — *not traded, long only* |
 | Position | **FLAT** |
 | Last trade | 2026-10-14 @ $459.79 → 2026-10-19 @ $445.76 · 3 bars · **-3.19%** (expire) |
-| VLO close | **$387.34** |
-| VLO open | $420.34 |
-| Profit Index | **35.16** $/bbl (RBOB 2.54 · HO 67.78) |
-| Z-score | **-2.57** (entry > +1.0) — fail |
-| Momentum (30d) | **-16.00** $/bbl (entry > +0.5) — fail |
-| Crack → VLO linkage | 0.30 (120d corr, diagnostic only) |
-
-## Pending bar — 2026-10-28
-
-Cracks have settled; the VLO close has not published. The signal reads only cracks, so it is already decided — but nothing can be filled until the close prints.
-
-| | |
-|---|---|
-| Signal | 🔴 short condition — *not traded, long only* |
-| Profit Index | **36.06** (RBOB 3.41 · HO 68.72) |
-| Z-score | **-2.06** (entry > +1.0) |
-| Momentum (30d) | **-17.69** (entry > +0.5) |
-
-*The z-score here uses the same month-aware window as every closed bar. Before 2026-10-29 this path used a plain front-month window and read **-1.66** on this bar — a 0.40 difference, because ten of the twenty-nine window bars sit in the previous contract month.*
+| VLO close | **$339.65** |
+| VLO open | $333.45 |
+| Profit Index | **19.17** $/bbl (RBOB -5.48 · HO 43.83) |
+| Z-score | **-2.37** (entry > +1.0) — fail |
+| Momentum (30d) | **-24.85** $/bbl (entry > +0.5) — fail |
+| Distance to signal | next bar's PI must reach **43.72** from 19.17 — momentum leg binds (z leg 39.93, momentum leg 43.72) |
+| Crack → VLO linkage | 0.28 (120d corr, diagnostic only) |
 
 ## Last 10 sessions
 
-Profit Index `█▇▆▆▆▄▄▂▂▁`  46.71 → 35.16
+Profit Index `█▇▆▆▅▅▄▃▂▁`  33.21 → 19.17
 
 | Date | Open | Close | Profit Index | RBOB | HO | z | Momentum | Signal |
 |---|---:|---:|---:|---:|---:|---:|---:|:--:|
-| 2026-10-14 | 459.79 | 459.78 | 46.71 | 12.92 | 80.49 | +0.88 | -0.72 | · |
-| 2026-10-15 | 456.50 | 444.06 | 44.03 | 10.96 | 77.10 | -0.30 | -2.08 | · |
-| 2026-10-16 | 447.34 | 444.71 | 43.22 | 10.06 | 76.37 | -0.68 | -2.25 | · |
-| 2026-10-19 | 445.76 | 433.31 | 43.09 | 9.05 | 77.14 | -0.78 | -1.90 | · |
-| 2026-10-20 | 433.58 | 433.42 | 42.62 | 7.55 | 77.69 | -1.04 | -2.44 | · |
-| 2026-10-21 | 433.64 | 436.75 | 40.07 | 7.77 | 72.37 | -2.05 | -5.73 | · |
-| 2026-10-22 | 439.55 | 426.28 | 39.92 | 5.32 | 74.51 | -1.92 | -7.48 | · |
-| 2026-10-23 | 428.98 | 419.28 | 37.87 | 3.04 | 72.70 | -2.40 | -9.23 | · |
-| 2026-10-26 | 418.00 | 426.76 | 37.51 | 3.85 | 71.17 | -2.25 | -8.69 | · |
-| 2026-10-27 | 420.34 | 387.34 | 35.16 | 2.54 | 67.78 | -2.57 | -16.00 | · |
+| 2026-11-13 | 378.75 | 379.83 | 33.21 | 0.09 | 66.33 | -1.48 | -7.91 | · |
+| 2026-11-16 | 373.82 | 369.73 | 31.35 | 0.05 | 62.65 | -1.77 | -11.34 | · |
+| 2026-11-17 | 372.94 | 363.77 | 29.79 | -0.94 | 60.53 | -1.91 | -13.50 | · |
+| 2026-11-18 | 360.57 | 343.70 | 28.61 | -1.51 | 58.73 | -1.96 | -16.18 | · |
+| 2026-11-19 | 342.09 | 338.46 | 28.03 | -1.21 | 57.26 | -1.93 | -19.73 | · |
+| 2026-11-20 | 336.34 | 334.18 | 27.51 | -1.23 | 56.25 | -1.86 | -16.99 | · |
+| 2026-11-23 | 337.74 | 329.40 | 24.87 | -1.41 | 51.14 | -2.13 | -17.79 | · |
+| 2026-11-24 | 327.38 | 324.67 | 24.13 | -1.45 | 49.71 | -2.08 | -23.11 | · |
+| 2026-11-25 | 317.76 | 323.00 | 20.71 | -4.84 | 46.26 | -2.42 | -26.00 | · |
+| 2026-11-30 | 333.45 | 339.65 | 19.17 | -5.48 | 43.83 | -2.37 | -24.85 | · |
 
 ## Performance
 
@@ -56,34 +44,22 @@ Locked window (2022-07-01 onward), **next-day-open fill**, costs 7 bps per side:
 
 | | Strategy | Buy & hold |
 |---|---:|---:|
-| Compound return | **+228.7%** | +258.7% |
-| CAGR | **+31.7%** | +34.4% |
-| Sharpe | **1.41** | 1.01 |
+| Compound return | **+228.7%** | +214.5% |
+| CAGR | **+30.9%** | +29.6% |
+| Sharpe | **1.39** | 0.90 |
 | Annualised vol | 21% | 36% |
 | Max drawdown | **-17.8%** | -42.9% |
 | Win rate | 60.6% | — |
 | Closed trades | 33 | — |
 | Average hold | 12.1 bars | — |
 
-### Execution sensitivity
-
-Same signal, same bars, same 33 trades — only the price moves.
-
-| Execution | Sharpe | Compound | Max DD | Win rate |
-|---|---:|---:|---:|---:|
-| **Next-day open** *(adopted)* | 1.41 | +228.7% | -17.8% | 60.6% |
-| Signal-day close *(the doc)* | 1.59 | +281.9% | -18.9% | 72.7% |
-| Next-day close | 1.13 | +153.4% | -18.0% | 63.6% |
-
-VLO gaps up the morning after a signal — the overnight close→open return averages **+0.27%** on entry bars against +0.07% on all bars — so the open fill pays up on entry and gives back on exit, **0.42% per trade** in all.
-
 ### Four windows — next-day-open fill
 
 | Window | Period | Sharpe | Compound | Max DD | Trades |
 |---|---|---:|---:|---:|---:|
-| **doc** | in-sample, the locked window | **1.41** | +229% | -18% | 33 |
+| **doc** | in-sample, the locked window | **1.39** | +229% | -18% | 33 |
 | **oos** | out-of-sample 2019-02 to 2022-06 | **1.02** | +146% | -28% | 32 |
-| **live** | live regime | **1.44** | +196% | -18% | 28 |
+| **live** | live regime | **1.42** | +196% | -18% | 28 |
 | **full** | all history | **1.18** | +709% | -28% | 65 |
 
 Worst window Sharpe: **1.02**. `oos` is the only window disjoint from the one the parameters were chosen on. Circular-shift placebo on the open fill: **p = 0.021**.
@@ -120,10 +96,10 @@ cost       7 bps per side
 ### Caveats
 
 - The panel is **RVO-limited**: RVO CY01 prints one business day behind the raw cracks, so the last bar is normally T−1 of the crack data.
-- The **newest bar is provisional**. The last bar’s Profit Index carries ~$1.9/bbl of typical error and up to $6.6, biased high on the distillate leg. Do not act on a same-day print.
-- The next-day-open fill needs an **Open column in the VLO export**. The daily export carries closes only; opens currently come from a one-off file and the archive.
+- The **newest bar is provisional**. The last bar's Profit Index carries ~$1.9/bbl of typical error and up to $6.6, biased high on the distillate leg. Do not act on a same-day print.
 - Returns are **price only** — no dividends, financing or borrow.
 - Linkage is a **displayed diagnostic, not a gate**. Tested as an entry filter and rejected (selection-aware placebo p = 0.295).
+- The forward curve is likewise a diagnostic. Tested as a replacement index and as an agreement gate; both rejected (`vlo-forward-index-swap.md`, `vlo-forward-agreement-gate.md`).
 
 ---
 
