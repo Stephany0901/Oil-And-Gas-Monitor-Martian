@@ -1,51 +1,67 @@
-# Friday, November 27, 2026
+# Tuesday, December 1, 2026
 
-*Educational market summary, not investment advice. US markets were closed Thursday for Thanksgiving and Friday is a shortened session, so the equity prices below are still Wednesday Nov 25 closes from FMP. Crude figures cover Thursday's ICE trading.*
+*This is an educational market summary, not investment advice. It was written early Tuesday before the US open, so equity and ETF figures are **Monday Nov 30 closes** from FMP. Crude prices are Monday settlements.*
 
 ## Market
 
-Brent rose for a third straight session on Thursday and settled at about **$96.57 (+$1.96, about +2.1%)**, its highest close in several weeks. NYMEX WTI did not settle because of the holiday. It traded near **$84.84 (+1.4%)** in the early afternoon, which leaves the Brent–WTI spread near $11.70. Two Gulf headlines drove the move. Houthi forces claimed an attack on Saudi Arabia's Ras Tanura refinery on Wednesday. Iran's IRGC then claimed that two tankers hit mines north of Oman's Khasab port, one reportedly carrying more than 2M bbl. No one has independently confirmed the mine claim, and Brent was down about 0.9% in the morning before it rallied. A refinery fire at Bangchak in Thailand and a drone strike on a Russian refinery added to supply worries. All of these figures come from secondary reports of Reuters, so check them against exchange data.
+**Crude closed out its worst month in years.** On Monday, January WTI settled at **$82.40** (−$0.68) and January Brent, which expired that day, settled at **$95.66** (+$0.22). WTI fell nearly 21% in November, its largest monthly drop since March 2020. Brent fell more than 18%. That ends four straight monthly gains that had taken Brent to about $117 at the end of October, when fears of escalation in the US-Israel war with Iran peaked. The main bearish driver is that Middle East exports have recovered: Kpler says Gulf crude exports reached about 15 mb/d in September and October, the highest since February. Forecasters are now looking at a surplus. The IEA sees a glut starting in Q4. Rystad puts the Q1 2027 surplus at about 3.8 mb/d, and the EIA sees about 4 mb/d in 2027, rising to 5.6 mb/d if Hormuz fully reopens. Prices are still being held up by attacks on tankers in Hormuz (UKMTO issued 28 warnings in November) and by Houthi strikes on Saudi sites, including Jeddah port and Ras Tanura. The Brent–WTI spread is still unusually wide at about $13. February Brent, now the front month, was trading near $91.7, which means the curve slopes downward into Q1.
 
-Oversupply still argues for lower prices. The IEA says supply exceeded demand in October for the first time since the Iran war began. Observed inventories rose 52M bbl, and the agency projects 2027 supply of 108.1M b/d against demand of about 104.3M b/d. US crude stocks are at 418.9M bbl after a third straight build. Retail gasoline averages about $3.56/gal, down about 73¢ in a month.
+**OPEC+ "buys time."** At its Nov 29 meeting the group rolled over its Q1 2027 targets. It deferred 2027 baselines to the June 6, 2027 ministerial meeting "or earlier," and endorsed the capacity review as the reference for those baselines. Iraq, which says it can produce 5.2 mb/d, and Kazakhstan are disputing their assessments, and Iraq is reportedly considering freezing its OPEC membership. That is the cohesion risk to watch now that the UAE has left. Rystad's view: "The oil market will not wait."
 
-**OPEC+:** Ministers meet Sunday, Nov 29. Sources tell Reuters the group will likely **roll over current targets for at least Q1 2027**, and Rapidan expects the big quota decisions to slip into 2027. Iraq rejects the capacity audit's estimate of under 5M b/d and wants about 6M b/d recognised, against its 4.43M quota. Kazakhstan is also pushing for a higher figure. The UAE is no longer in the group.
+**Natural gas:** NYMEX January (NGF27) traded down about 1.7%, near **$3.43/MMBtu**, early Monday. The 50-day average is about $3.67. Weather models moved away from a broad cold outbreak, and a strong El Niño is weakening the winter demand outlook. Production is above 112 Bcf/d. Record LNG feedgas, about 21–22 Bcf/d, is still the main support. The last EIA report showed a 24 Bcf draw, taking storage to 3,858 Bcf.
 
-**Natural gas:** NYMEX had no settlement on Thursday. January last traded near $3.66/MMBtu after December expired at about $3.27. The first storage withdrawal (24 Bcf, to 3,858 Bcf, about 2% above the five-year average) and record LNG feedgas are offsetting warmer early-December forecasts. Funds hold a large net short (about 236k contracts), which raises the risk of short covering.
-
-**Company headlines:** There was no major US oil and gas M&A or earnings news during the holiday.
+**Company headlines:** There was no new major M&A or earnings news. Refiners led on Monday, with MPC +3.3% and VLO +3.1%, and refiners have reported very strong Q3 margins (VLO's was $39/bbl). XOM finished November down about 14.5% from its record of $187.25 on Oct 30, without missing earnings. Chevron's ~$5B Beacon Offshore (Gulf of Mexico) deal is still the open M&A story.
 
 ## Earnings
 
-**(a) Reported in the last ~24h:** No watchlist names or sector peers reported. Imperial Petroleum (IMPP, tankers) was scheduled for Nov 26 (EPS est. $1.15, revenue est. $73.8M), but FMP has no actuals yet. RGC Resources (RGCO) has moved to Nov 30.
+**(a) Reported in the last ~24h (Mon Nov 30, FMP actuals):**
 
-**(b) Reporting today (Fri Nov 27):**
-- **Nordic American Tankers (NAT):** pending. EPS est. $0.19, revenue est. $74.1M. FMP's date may be a placeholder.
+- **Pyxis Tankers (PXS): BEAT.** EPS was $0.37 against an estimate of $0.24, and revenue was $12.2M against $11.15M.
+- **Heidmar (HMR): BEAT.** EPS was $0.12 against an estimate of $0.08. Revenue actual has not been posted yet; the estimate was $20.3M.
+- **Nordic American Tankers (NAT): MISS.** EPS was $0.12 against an estimate of $0.20. Revenue actual has not been posted; the estimate was $70.4M.
+- **Castor Maritime (CTRM):** EPS was −$0.09. There was no estimate. **Toro (TRCGF):** EPS was −$0.01, with no estimate.
+- **RGC Resources (RGCO, gas utility)** (EPS est. $0.245) and **ENSERVCO (ENSV)** (EPS est. −$0.03): no actuals posted yet.
+- No marquee names reported, so no guidance color is needed. KMI is not in this window.
 
-**(c) Upcoming (next 7 days):**
-- **Mon Nov 30:** Pyxis Tankers (PXS): EPS est. $0.24, revenue est. $11.2M. Heidmar (HMR): EPS est. $0.045, revenue est. $22.4M. RGC Resources (RGCO, gas utility): EPS est. $0.245, revenue est. $32.3M.
-- **Wed Dec 2:** Castor Maritime (CTRM): no estimate.
+**(b) Reporting today (Tue Dec 1):** No oil and gas names are on the FMP calendar.
 
-**Majors and large E&Ps:** None report in the window. Q4 results start in late January 2027. SLB, HAL and BKR come first (around Jan 16–23), then XOM and CVX at the end of January or early February, then E&Ps and midstream through mid-February.
+**(c) Upcoming (next 7 days, Dec 2–8):**
+
+- **Wed Dec 2:** PermRock Royalty Trust (PRT): EPS est. $0.086, revenue est. $4.9M.
+- **Thu Dec 3:** REX American Resources (REX, ethanol/renewable fuels): EPS est. $0.53, revenue est. $206.5M.
+- **Fri Dec 4:** KNOT Offshore Partners (KNOP, shuttle tankers): EPS est. $0.07, revenue est. $94.4M.
+- **Dec 7–8:** No oil and gas names are scheduled.
+
+**Majors and large E&Ps:** None report in this window. Q4 season starts around mid-January with SLB, HAL, BKR and KMI. XOM, CVX, COP and most large E&Ps follow in late January to early February.
 
 ## Today's movers
 
-There was no US session on Thursday, so these are **Wednesday Nov 25** one-day changes from FMP single-symbol quotes. The quote endpoint worked on Starter, but the comma-separated batch call returned nothing, so no SMA-derived workaround was needed. The sector rose: XLE +0.74%, XOP +1.00%, XES +2.73%.
+These are Monday Nov 30 1-day changes. FMP live quote endpoints are gated on the Starter plan, so the moves were **derived from daily closes returned by the technicalIndicators 200-day SMA endpoint** for the priced subset: 18 stocks plus 3 ETFs.
 
-- **Top gainers:** SLB +3.26% ($48.52), DVN +2.71% ($42.45), HAL +2.31% ($31.61). FANG was just behind at +2.30%.
-- **Top decliners:** MPC -2.50% ($346.27), VLO -0.51% ($323.00), PSX -0.37% ($236.08). XOM was flat at -0.04%.
+**Up:**
 
-Brent's further gain on Thursday points to a firmer open on Friday for E&Ps and services, while refiners face higher feedstock costs. ET's FMP quote is still stale (timestamp mid-October), so it was left out. Hess (HES) remains removed after Chevron closed the acquisition. No other watchlist ticker returned not_found.
+- **TRGP:** +3.3%, to $289.83.
+- **MPC:** +3.3%, to $371.64.
+- **VLO:** +3.1%, to $339.65.
+
+**Down:**
+
+- **SLB:** −0.4%, to $49.42.
+- **KMI:** −0.3%, to $31.98.
+- **CVX:** −0.2%, to $211.99. Only these three closed lower.
+
+**ETFs:** XLE +0.9% ($62.22), XOP +1.2% ($171.99), XES +1.2% ($98.68).
+
+**Data note:** **ET (Energy Transfer)** returned "not_found" from FMP today. It has been dropped from this run, the same way HES was, and won't be retried.
 
 ## Stocks to watch
 
-- **MPC / VLO / PSX:** Refiners fell while crude rose. A $96 Brent squeezes cracks further, and MPC is about 17% below its 50-day average.
-- **SLB / HAL:** Services led two days in a row but remain below their 200-day averages (SLB about 6% below, HAL about 11%). The Friday follow-through will test whether this is a rotation or short covering.
-- **COP / EOG / FANG:** These names are most exposed to Sunday's OPEC+ decision. A rollover is the base case, so a surprise in either direction would hit them first.
-- **LNG (Cheniere):** It closed at $301.99, above its 50- and 200-day averages, helped by record feedgas, the first storage draw and Hormuz LNG risk.
-- **BKR:** About 22% below its 200-day and near its $44.26 52-week low.
+- **OXY:** It trades about 3.6% below its 200-day average, at the lowest EV/EBITDA in the screen (about 4.3x), and is the most leveraged to a WTI rebound.
+- **VLO / MPC:** Refiners are leading as margins stay elevated. Watch for any fade in diesel cracks after September's record.
+- **XOM:** It fell 14.5% in November while fundamentals held. The $1.07 dividend is payable Dec 10. It is a test of whether the selloff has gone too far.
+- **BKR:** It is the furthest below its 200-day in the group (about −19%), so it is the services name to watch for a turn if 2027 activity guidance firms.
+- **LNG:** Record feedgas supports it, and it sits about 17% above its 200-day. It is a hedge if the oil glut deepens while gas exports hold.
 
 ## Screen idea
 
-**OXY** still has the best mix of trading below its 200-day average and low valuation. It is at $53.95, about 5.5% below its 200-day of $57.12, with TTM EV/EBITDA of about **4.2x**, the lowest of the five below-200-day names screened. The others were DVN 5.9x, FANG 7.8x, HAL 8.1x and EPD 10.4x. OXY's TTM FCF yield is about 12.4% and net debt/EBITDA about 0.5x. This is a screening idea for further research, not a recommendation.
-
-*Sources: Reuters via Investing.com (Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns, Nov 26); IBTimes (Nov 26); QNC News / Reuters (OPEC+ set to roll over targets, Nov 26); IndexBox (Iraq capacity, Nov 26); Energy News Beat (Thanksgiving roundup, Nov 26); TradingNews (natural gas, Nov 24); FMP quotes, key-metrics-ttm and earnings calendar.*
+**Occidental (OXY)** combines a price below its 200-day average (close $55.13 against an SMA of $57.20, −3.6%) with the cheapest TTM EV/EBITDA of the five below-200-day names checked: **4.3x**, against DVN 6.1x, FANG 7.9x, HAL 8.2x and BKR 12.1x. It also has a free cash flow yield of about 12% and net debt/EBITDA of about 0.5x. The risk is that it is the most exposed to a crude glut. This is an educational screen, not a recommendation.
