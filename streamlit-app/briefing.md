@@ -1,56 +1,56 @@
-# Thursday, December 3, 2026
+# Friday, December 4, 2026
 
-*This is an educational market summary, not investment advice. It was written early Thursday, before the US open. Equity and ETF figures are **Wednesday Dec 2 closes** from FMP live quotes. Quotes returned data today, so the SMA fallback was not needed. Crude prices are Wednesday settlements.*
+*This is an educational market summary, not investment advice. It was written early Friday, before the US open. Equity and ETF figures are **Thursday Dec 3 closes** from FMP live quotes. Quotes returned data, so the SMA fallback was not needed. Crude prices are Thursday settlements.*
 
 ## Market
 
-**Crude added a second day of gains, but most of the move faded.** On Wednesday, February Brent settled at **$95.33** (+$0.54, +0.6%) and January WTI at **$86.99** (+$0.58, +0.7%). Both traded much higher during the day: Brent reached $96.55 and WTI $88.09 before sellers came in. Hormuz was again the driver. Iran's Revolutionary Guards navy said two more tankers hit sea mines on Tuesday night, one near Khasab (Oman) and one in the eastern channel. Some outlets say the claims are not yet independently confirmed. Two things pulled against the rally. The EIA reported a **3.3 mb US crude build**, and the global supply picture has not changed: Gulf output is high and a 2027 surplus is still widely forecast. The US SPR is at its lowest level since records began in 1982, and some banks say refilling it could support prices next year. Brent has now recovered roughly a quarter of November's ~19% fall. The market is driven by headlines, and $96–97 Brent is acting as resistance.
+**Crude gave back its two-day rally.** On Thursday, January WTI settled at **$84.36** (−$2.63, −3.0%) and February Brent at **$92.94** (−$2.39, −2.5%). Both fell from early highs: WTI traded $84.14–87.54 and Brent $92.73–95.95. That puts the week back near Monday's levels (WTI $82.40, Brent $90.44). Supply weighed on prices. US output hit a record for a sixth straight week, and commercial crude rose 3.3 mb in the week to Nov 27 (after +1.1 mb the week before). The IEA still expects the market to return to surplus as Middle East exports recover. Kpler puts November Middle East crude exports at 15.94 mb/d, down from 19.05 mb/d in October. Vortexa sees a smaller drop and says evasive shipping makes the flows harder to track. Hormuz still limits how far prices can fall. Iran's Revolutionary Guards reported another tanker hitting a mine while leaving the Strait. Iranian state media also claimed strikes on Saudi Abqaiq and Khurais facilities; this was unverified and Saudi Arabia had not commented. The pattern from earlier in the week held: headline-driven rallies stall at $95–96 Brent.
 
-**OPEC+:** Nothing new since the Nov 29 ministerial, which held Q1 2027 targets flat and deferred 2027 baselines to the June 6, 2027 meeting. The questions to watch are Iraq's push for a higher ceiling and Aramco's January OSPs, which are expected to be cut again.
+**OPEC+:** Nothing new. Q1 2027 targets are held flat and the 2027 baselines are deferred to June. The next things to watch are Aramco's January OSPs and Iraq's push for a higher quota.
 
-**Natural gas:** January Henry Hub was choppy Wednesday in a **~$3.50–3.64/MMBtu** range. It tested the 50-day average (~$3.66) but could not hold. Today's EIA storage report (week to Nov 27) is expected to show a **~21 Bcf draw**, after −24 Bcf the week before, with stocks ~2% above the five-year average. Forecasts for a warm East through mid-December cap the upside. However, funds are near a six-year-high net short (~236k contracts), so a bigger draw than expected could force short covering.
+**Natural gas:** EIA reported a **24 Bcf draw** for the week to Nov 27. That was slightly bullish against consensus (~20–21 Bcf) but well below the five-year average draw of 40 Bcf. Stocks are at 3,834 Bcf, **96 Bcf (~2.6%) above the five-year average**. January Henry Hub was choppy, held a technical support level and ended higher. Strong LNG demand offset a mild weather outlook. The settlement price was not available from the sources read. The surplus versus normal is still widening.
 
-**Company headlines:** No major oil & gas M&A or earnings. Gas infrastructure led again, while oilfield services lagged.
+**Company headlines:** No major oil & gas M&A or earnings. E&Ps fell the most with crude. Gas pipelines (WMB) were the exception.
 
 ## Earnings
 
-**Reported in the last ~24h:** None among oil & gas names. The FMP earnings calendar for Dec 2–10 (520 entries) contains no watchlist or sector-peer symbols across E&P, integrated, services, midstream, refining and drilling.
+**Reported in the last ~24h:** None among oil & gas names. The FMP earnings calendar for Dec 3–11 (406 entries) has no watchlist or sector-peer symbols across E&P, integrated, services, midstream, refining and drilling.
 
-**Reporting today (Dec 3):** None in the sector.
+**Reporting today (Dec 4):** None in the sector.
 
-**Upcoming (Dec 4–10):** None in the sector. The window is mostly tech, software and retail.
+**Upcoming (Dec 7–11):** None in the sector.
 
-**When the sector reports:** Q4 2026 season starts mid-January. SLB and HAL usually go first (~Jan 16–21), then KMI (~3rd week of January) and BKR. XOM and CVX report around the end of January. Large E&Ps (COP, EOG, DVN, FANG, OXY) and refiners (VLO, MPC, PSX) report late January through February. Dates should appear on the calendar in early January.
+**When the sector reports:** The Q4 2026 season starts mid-January. SLB and HAL usually go first (~Jan 16–21), then KMI (~3rd week of January) and BKR. XOM and CVX report around the end of January. Large E&Ps (COP, EOG, DVN, FANG, OXY) and refiners (VLO, MPC, PSX) report late January through February.
 
 ## Today's movers
 
-*Wednesday Dec 2 % changes from FMP quotes. Only three names closed lower.*
+*Thursday Dec 3 % changes from FMP quotes. Only three ranked names closed higher.*
 
 **Biggest gainers**
-- **WMB +2.6%** ($72.29): second straight day leading the group. It is now testing its 200-day average ($72.54) from just below.
-- **TRGP +2.3%** ($307.45): ~3% below its 52-week high ($316.60).
-- **KMI +2.1%** ($33.50): near its 52-week high ($34.81). LNG +1.8% ($326.09) was just behind and is less than 1.5% from its 52-week high.
+- **WMB +2.1%** ($73.83): third straight day leading the group. It closed **above its 200-day ($72.54)**, the breakout flagged yesterday.
+- **BKR +0.4%** ($49.41): recovered from a $48.22 low. Still ~17% below its 200-day.
+- **VLO +0.0%** ($356.86): flat after trading $350.51–361.61. It held up better than MPC (−0.8%) and PSX (−0.6%).
 
 **Biggest decliners**
-- **HAL −1.6%** ($32.26): closed at its low of the day, ~10% below its 200-day.
-- **BKR −0.6%** ($49.20): still ~17% below its 200-day ($59.34).
-- **MPC −0.3%** ($378.74): faded from a $386.64 high. VLO (+1.5%) outperformed among the refiners.
+- **FANG −3.3%** ($181.50): the most crude-exposed Permian name. It is now ~5% below its 200-day ($191.90).
+- **DVN −3.0%** ($43.42): closed on its low, ~6% below its 200-day.
+- **EOG −2.4%** ($149.75), with EPD (−2.4%) and COP (−2.3%) close behind.
 
-**ETFs:** XLE +0.9%, XES +0.7%, XOP +0.4%. Integrated names and midstream beat the E&Ps, which gave back most of their intraday gains along with crude.
+**ETFs:** XOP −2.1%, XES −1.4%, XLE −1.3%. E&Ps lagged the integrateds (XOM −1.0%, CVX −1.5%).
 
 *Data note: FMP's ET quote still carries a stale mid-October timestamp, so ET is excluded from the ranking. HES remains off the watchlist (acquired by Chevron). Multi-symbol quote requests return not_found, so each ticker was quoted one at a time.*
 
 ## Stocks to watch
 
-- **WMB**: two days of leadership into its 200-day average. A close above ~$72.5 would confirm the gas-infrastructure bid.
-- **HAL**: the weakest name, closing on its low. Shows whether services selling continues even with crude near $87.
-- **LNG**: close to its 52-week high, with feedgas near records. Gives a read on export sentiment ahead of today's storage data.
-- **OXY**: still the cheapest name on EV/EBITDA and still below its 200-day. It gained only +0.4% despite firmer crude.
-- **VLO**: +1.5% and the strongest refiner, but still ~8% below its 50-day ($388.50).
+- **WMB**: closed above its 200-day for the first time in this run. A second close above ~$72.5 would confirm the break.
+- **FANG**: the worst performer and back below its 50-day and 200-day. Watch it if WTI loses $84.
+- **HAL**: −2.1% to $31.57, ~11.5% below its 200-day. Services are still being sold even with crude in the mid-$80s.
+- **LNG**: −0.8% after nearing its 52-week high ($330.73). A test of whether the gas-export bid holds while the storage surplus widens.
+- **OXY**: still the cheapest name on EV/EBITDA, and it has fallen further below its 200-day.
 
 ## Screen idea
 
-**OXY**: it closed at $56.08, about 2.0% below its 200-day average ($57.25). It has the lowest TTM EV/EBITDA of the below-200-day names checked: **4.3x**, vs DVN 6.2x, FANG 8.1x, HAL 8.2x and SLB 11.6x. FCF yield is ~12% and net debt/EBITDA ~0.5x. It is a candidate for further study, not a recommendation. Of these names it is the most exposed to crude, so it would also be the most affected if the Hormuz premium reverses.
+**OXY**: closed at $55.00, about **4.0% below its 200-day average ($57.30)**. It has the lowest TTM EV/EBITDA of the below-200-day names checked: **4.3x**, vs DVN 6.0x, FANG 7.9x, HAL 8.0x and EPD 10.6x. FCF yield is ~12% and net debt/EBITDA ~0.5x. It is a candidate for further study, not a recommendation. As the most crude-levered of these names, it would fall the most if the Hormuz premium unwinds.
 
 ---
-*Sources: The Circuitry (Reuters-sourced Dec 2 oil settles), Global Eye 24 (EIA crude build, SPR), FinScans / FinanceFeeds (Hormuz tanker reports), Wisevoter and FXEmpire (natural gas, storage preview, positioning), Enerdata / World Oil (OPEC+), FMP quotes, key-metrics-ttm and earnings calendar.*
+*Sources: The Circuitry (Xinhua-credited Dec 3 oil settles), Rallies.ai (record US output, SPR, IEA, Hormuz tanker report), FinScans (Kpler/Vortexa export data), NGI and IndexBox (EIA storage, Henry Hub color), Enerdata / World Oil (OPEC+), FMP quotes, key-metrics-ttm and earnings calendar.*
