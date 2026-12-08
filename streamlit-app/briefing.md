@@ -1,46 +1,45 @@
-# Oil & Gas Briefing — Monday, December 7, 2026
+# Oil & Gas Briefing — Tuesday, December 8, 2026
 
-*Prices are Friday Dec 4 closes (markets were shut over the weekend). Educational only, not investment advice.*
+*Prices are Monday Dec 7 closes. Educational only, not investment advice.*
 
 ## Market
 
-**Crude:** Oil fell for a third straight session on Friday. Brent settled at **$91.63** (−1.4%) and WTI near **$83.15** (−1.4%). Brent still finished the week about +0.9% (Nov 27: $90.84) because of an early-week spike to $95.33 on Dec 2; it then gave up ~$3.70 in two sessions. Friday's drivers were demand-side: an unexpected **US November job loss** (consensus was about +90k) revived growth worries, and EIA data showed crude builds, higher refinery runs and rising product stocks. Supply keeps recovering. Gulf loadings held above 80% of prewar levels in November, and the IEA expects a return to surplus in Q4. In early Asia trade Monday, Brent was ~$91.60 and WTI ~$83.10, flat in thin liquidity. Saudi Aramco reportedly cut its official selling prices ahead of this week's Fed decision. Weekend risk stayed high: the Houthis attacked a Saudi power plant on Farasan Island, Marisks counted six tanker attacks off the UAE's east coast in ~48 hours (including the *Desh Viraat* at Fujairah), and Iran's president said Tehran is "ready for dialogue" while mediation stays stalled. November was brutal: Brent −18% and WTI −19% for the month.
+**Crude:** Oil fell for a third straight session on Monday. WTI (Jan) settled at **$81.59** (−$1.56, −1.9%) and Brent (Feb) at **$89.89** (−$1.74, −1.9%), giving up an early gain of almost 2%. That gain came from fresh weekend tanker attacks near Fujairah and in the Gulf of Oman, which Saxo's Ole Hansen said "barely registered" once surplus math took over. Gulf loadings are back above 80% of prewar levels, aided by ship-to-ship transfers. The latest EIA data showed crude stocks up 3.3 mb to 422.2 mb with record US output of 14.09 mb/d. Saudi Aramco cut January OSPs to Asia for a third month, to multi-decade lows. The US also said it would remove several Iran-linked vessels from its sanctions list. Next catalysts are this week's Fed decision and the IEA monthly report on Friday, which is expected to confirm a return to surplus this quarter. Brent is now below $90, about $5 off last week's Dec 2 spike to $95.33.
 
-**Natural gas:** Henry Hub futures snapped a three-day winning streak on Friday. Weather models turned near-normal, with little freezing air, and the storage surplus is seen widening. Strong LNG feedgas is the main support. Spot gas for weekend/Monday delivery fell for a fourth straight session.
+**Natural gas:** Gas was the weakest energy contract. NYMEX January settled at **$3.477/MMBtu (−3.0%)**. The 15-day heating-degree-day outlook is near a 50-year low, and Lower-48 dry gas output is ~113.7 Bcf/d (+2% y/y). Storage stands at 3,834 Bcf (−24 Bcf w/w), 2.6% above the five-year average, and the surplus is expected to widen on light draws. Products were also weak: ULSD fell 2.7% to $3.366/gal and RBOB 1.1% to $2.439/gal.
 
-**OPEC+:** At the Nov 29 meeting, OPEC+ held Q1-2027 targets but **deferred 2027 quotas**. It endorsed an independent maximum-sustainable-capacity audit (consultations due by end-March) and set the next ministerial meeting for **June 6, 2027**. Iraq is seeking 5.9 mb/d against a 4.9 mb/d capacity assessment, and Kazakhstan also disputes its number. The UAE left the group in May.
+**OPEC+:** Russia's Novak said OPEC+ will likely keep current quotas into 2027. That fits the Nov 29 decision to hold Q1 targets and defer 2027 quotas pending a capacity audit. The next ministerial meeting is June 6, 2027.
 
-**Company headlines:** BP Canada is transferring its last oil sands rights (Terre de Grace) to Burgess, which completes its Canadian oil sands exit. Petronas is taking 30% of Equinor's Bay du Nord (FID targeted for early 2027). Saturn is buying Baytex's Viking assets for C$253M (~9,600 boe/d). A Prince Rupert port strike is disrupting Canadian propane exports (Keyera). The US rig count was flat at 607.
+**Company headlines:** There was little fresh M&A in the last 24h. Recently completed deals include Transocean–Valaris (~$16.5B combined EV) and Cenovus–Athabasca (~C$4.3B cash plus shares). Chevron's reported ~$5B majority-stake deal for Beacon Offshore is still unconfirmed.
 
 ## Earnings
 
-- **Reported in the last ~24h:** None. No watchlist or sector-peer names reported over the weekend.
-- **Reporting today (Dec 7):** None in oil & gas.
-- **Upcoming (Dec 8–14):** No E&P, integrated, services, midstream, refining or drilling names are on FMP's calendar. Energy-adjacent names:
-  - **Tue Dec 8:** CASY (Casey's, fuel retail). Est. EPS $5.77, revenue ~$5.59B. Watch for fuel margin per gallon.
-  - **Thu Dec 10:** UEC (est. EPS −$0.04) and UROY (est. −$0.01), both uranium.
-- **Majors/large E&Ps:** Mid-December is the off-season. Q4 reports typically start in the third week of January (SLB, HAL, BKR, KMI first) and run through late January to early February (XOM, CVX, COP, EOG and the refiners). Watch for 2027 capex and guidance releases in December instead.
+- **Reported in the last ~24h:** None. No watchlist or oil & gas sector-peer names reported on Dec 7.
+- **Reporting today (Tue Dec 8):** No oil & gas names. Energy-adjacent: **CASY** (Casey's, fuel retail) has est. EPS **$5.75** and revenue **~$5.59B**. Watch fuel margin per gallon after the recent drop in pump prices.
+- **Upcoming (Dec 9–15):** No E&P, integrated, services, midstream, refining or drilling names are on FMP's calendar.
+  - **Thu Dec 10:** UEC (est. EPS −$0.04, revenue ~$9.5M) and UROY (est. −$0.01, revenue ~$56M), both uranium and energy-adjacent only.
+- **Majors/large E&Ps:** This is the off-season. Q4 reports typically start in the third week of January (SLB, HAL, BKR, KMI first) and run through late January to early February (XOM, CVX, COP, EOG, OXY and the refiners). Until then, December 2027 capex and production guidance releases are the main company catalysts.
 
 ## Today's movers
 
-*Friday Dec 4 session. FMP live quotes worked today, so these are real 1-day % changes.*
+*Monday Dec 7 session. FMP live quotes worked again, so these are real 1-day % changes. Every watchlist name closed flat or lower.*
 
-- **Up:** TRGP **+2.97%** ($312.09, near its 52-week high of $316.60) · EPD **+0.98%** · XOM **+0.58%**
-- **Down:** SLB **−1.46%** · BKR **−1.01%** · WMB **−0.99%** (OXY −0.80% next)
-- **ETFs:** XLE +0.13% · XOP −0.33% · XES −0.91%. Services lagged again, and XOP and XES both sit below their 200-day averages.
-- **Data note:** FMP's ET (Energy Transfer) quote is stale (last updated mid-October) and its moving-average endpoint returns "not_found". ET is excluded from movers and won't be retried until the data returns.
+- **Best (least negative):** OXY **0.00%** ($54.56) · XOM **−0.09%** ($162.15) · CVX **−0.13%** ($212.04)
+- **Worst:** BKR **−2.51%** ($47.68) · SLB **−2.23%** ($47.35) · MPC **−1.57%** ($370.30) (VLO −1.53% and FANG −1.21% next)
+- **ETFs:** XLE −0.67% · XOP −0.66% · XES **−2.40%**. Services led the decline again. XES is ~15% below its 200-day, and XOP is ~2.6% below its own. XLE is still ~4% above its 200-day, held up by the majors.
+- **Data note:** FMP's ET (Energy Transfer) quote is still stale (last updated mid-October), so ET is excluded from movers. HES was removed after Chevron's acquisition.
 
 ## Stocks to watch
 
-- **OXY:** Today's screen pick (below). It is the most oil-levered large cap on a cheap multiple, so it will be sensitive to whether crude holds $83 WTI.
-- **TRGP:** Breaking toward its 52-week high on NGL/Permian volume strength. It is about 16% above its 200-day, so check how stretched it is.
-- **SLB / BKR:** Services keep sliding. Both are well below their 200-day averages (BKR −17%) as the market prices flat 2027 upstream spend.
-- **VLO / MPC:** Refiners are about 8–10% below their 50-day averages after a huge 2026 run. Diesel fell ~3% last week, so cracks are worth watching.
-- **LNG:** Trading near its 52-week high ($330.73) with strong US LNG feedgas. It is one of the few names firmly above both moving averages.
+- **BKR:** Worst performer on the day and ~19% below its 200-day. The services de-rating continues as the market prices in flat 2027 upstream spend.
+- **SLB / HAL:** Services weakness is spreading. SLB is ~8% and HAL ~12% below their 200-day averages, with no Q4 prints until mid-to-late January.
+- **MPC / VLO:** Refiners fell ~1.5% as ULSD dropped 2.7%. Both are ~9–11% below their 50-day averages, so watch diesel cracks.
+- **OXY:** Flat on a down day and still the cheapest name in today's screen (below).
+- **LNG:** Down 1.2% but still near its 52-week high ($330.73). It is worth watching against the weak Henry Hub tape and the strong LNG feedgas.
 
 ## Screen idea
 
-**OXY** is about **4.9% below its 200-day average** ($54.56 vs $57.36). It has the **lowest TTM EV/EBITDA (4.2x)** of the below-200-day group: DVN 6.0x, FANG 7.9x, HAL 8.1x, EPD 10.6x, SLB 11.3x. Its free-cash-flow yield is ~12% and net debt/EBITDA is ~0.5x. Seven watchlist names sit below their 200-day (OXY, DVN, FANG, SLB, HAL, BKR, EPD). DVN is the runner-up on value. *Educational screen output, not a recommendation.*
+**OXY** is about **4.9% below its 200-day average** ($54.56 vs $57.36). It has the **lowest TTM EV/EBITDA (4.2x)** of the below-200-day group: DVN 6.0x, FANG 7.8x, HAL 8.0x, EPD 10.6x. Its free-cash-flow yield is ~12% and net debt/EBITDA is ~0.5x. One caveat: a tax-burden ratio above 1 suggests one-off items in TTM earnings, so the multiple may flatter. Seven watchlist names sit below their 200-day (OXY, DVN, FANG, SLB, HAL, BKR, EPD), and DVN is the runner-up on value. *Educational screen output, not a recommendation.*
 
 ---
-Sources: [Reuters via KELO — Oil slips for third session](https://kelo.com/2026/12/06/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy/) · [OGJ — OPEC+ defers 2027 output decision](https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes) · [NGI — Bearish weather maps weigh on natgas](https://naturalgasintel.com/news/bearish-weather-maps-weighing-on-natural-gas-market-ahead-of-weekend/) · [BOE Report Daily Wrap, Dec 4](https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/) · [Mansfield Energy — Week in Review](https://mansfield.energy/2026/12/04/week-in-review-u-s-supply-growth-weighs-on-global-oil-prices/) · [FX Leaders — Saudi price cuts](https://www.fxleaders.com/news/2026/12/06/wti-and-brent-oil-prices-head-down-as-saudi-arabia-cuts-prices-before-fed-rate-decision/) · FMP (quotes, key-metrics-ttm, earnings calendar, Brent EOD)
+Sources: [Rigzone — Oil falls as supply recovery outweighs attacks (Dec 7)](https://www.rigzone.com/news/oil_falls_as_supply_recovery_outweighs_attacks-07-dec-2026-185258-article) · [The Circuitry — WTI $81.59 / Brent $89.89](https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8159-and-brent-at-8989) · [Futures & Options market report, Dec 7 (oil, natgas, products, EIA)](https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-for-a-third-day-as-a-surplus-outlook-erases-an-early-tanker-attack-gain-dec-7-2026/) · [NGI](https://naturalgasintel.com/) · [Oil & Gas 360 — M&A](https://www.oilandgas360.com/tag/mergers-acquisitions/) · [Offshore — Chevron/Beacon reports](https://www.offshore-mag.com/regional-reports/us-gulf-of-mexico/news/55419691/reports-chevron-to-acquire-majority-stake-in-beacon-offshore-energy) · FMP (quotes, key-metrics-ttm, earnings calendar)
