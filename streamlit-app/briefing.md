@@ -1,45 +1,51 @@
-# Oil & Gas Briefing — Tuesday, December 8, 2026
+# Oil & Gas Briefing — Wednesday, December 9, 2026
 
-*Prices are Monday Dec 7 closes. Educational only, not investment advice.*
+*Educational market summary, not investment advice. Stock prices are FMP daily closes through the Dec 8 session (Dec 8 close vs Dec 7 close).*
 
 ## Market
 
-**Crude:** Oil fell for a third straight session on Monday. WTI (Jan) settled at **$81.59** (−$1.56, −1.9%) and Brent (Feb) at **$89.89** (−$1.74, −1.9%), giving up an early gain of almost 2%. That gain came from fresh weekend tanker attacks near Fujairah and in the Gulf of Oman, which Saxo's Ole Hansen said "barely registered" once surplus math took over. Gulf loadings are back above 80% of prewar levels, aided by ship-to-ship transfers. The latest EIA data showed crude stocks up 3.3 mb to 422.2 mb with record US output of 14.09 mb/d. Saudi Aramco cut January OSPs to Asia for a third month, to multi-decade lows. The US also said it would remove several Iran-linked vessels from its sanctions list. Next catalysts are this week's Fed decision and the IEA monthly report on Friday, which is expected to confirm a return to surplus this quarter. Brent is now below $90, about $5 off last week's Dec 2 spike to $95.33.
+**Crude is grinding lower on supply-glut worries.** WTI slipped about 0.6% to roughly $81/bbl and Brent about 0.5% to roughly $89.4 on Dec 8, the fourth straight losing session, with Brent back below $90. The bearish case has three parts. First, the IEA expects the market to swing back into surplus this quarter. Second, Russia's Novak says OPEC+ will hold current quotas into 2027, so near-term cuts are off the table; the group already kept December targets flat at its November 1 meeting. Third, Saudi Aramco cut January official selling prices to Asia to some of the lowest levels in decades, a market-share signal. Futures curves have turned more bearish. Geopolitical risk is still there: tanker incidents around Hormuz, including mine-related explosions and an LNG carrier hit by a projectile, have so far been shrugged off. One supportive datapoint is that US SPR stocks fell about 3.4 MMbbl to 267.1 MMbbl, the lowest since records began in 1982.
 
-**Natural gas:** Gas was the weakest energy contract. NYMEX January settled at **$3.477/MMBtu (−3.0%)**. The 15-day heating-degree-day outlook is near a 50-year low, and Lower-48 dry gas output is ~113.7 Bcf/d (+2% y/y). Storage stands at 3,834 Bcf (−24 Bcf w/w), 2.6% above the five-year average, and the surplus is expected to widen on light draws. Products were also weak: ULSD fell 2.7% to $3.366/gal and RBOB 1.1% to $2.439/gal.
+**Natural gas bounced.** Henry Hub recovered to about $3.60/MMBtu on Dec 8 (+~3%) after dipping below $3.50 on Monday. The bearish side is record Lower-48 output (about 115.5 bcf/d month to date), storage running about 4.5% above normal, and mild weather through about Dec 19. The bullish side is record LNG feedgas (about 19.8 bcf/d), which remains the main offset.
 
-**OPEC+:** Russia's Novak said OPEC+ will likely keep current quotas into 2027. That fits the Nov 29 decision to hold Q1 targets and defer 2027 quotas pending a capacity audit. The next ministerial meeting is June 6, 2027.
-
-**Company headlines:** There was little fresh M&A in the last 24h. Recently completed deals include Transocean–Valaris (~$16.5B combined EV) and Cenovus–Athabasca (~C$4.3B cash plus shares). Chevron's reported ~$5B majority-stake deal for Beacon Offshore is still unconfirmed.
+**Equities:** XLE edged up 0.3%, while XOP (–0.4%) lagged on weaker crude. Services (XES +1.1%) and midstream/LNG led. Refiners were the clear laggards: MPC, VLO and PSX all fell more than 1%, extending the fade from a strong 2026 run. Earlier in the month, Goldman Sachs cut MPC to Neutral (PT $415) and upgraded PSX to Buy (PT $305).
 
 ## Earnings
 
-- **Reported in the last ~24h:** None. No watchlist or oil & gas sector-peer names reported on Dec 7.
-- **Reporting today (Tue Dec 8):** No oil & gas names. Energy-adjacent: **CASY** (Casey's, fuel retail) has est. EPS **$5.75** and revenue **~$5.59B**. Watch fuel margin per gallon after the recent drop in pump prices.
-- **Upcoming (Dec 9–15):** No E&P, integrated, services, midstream, refining or drilling names are on FMP's calendar.
-  - **Thu Dec 10:** UEC (est. EPS −$0.04, revenue ~$9.5M) and UROY (est. −$0.01, revenue ~$56M), both uranium and energy-adjacent only.
-- **Majors/large E&Ps:** This is the off-season. Q4 reports typically start in the third week of January (SLB, HAL, BKR, KMI first) and run through late January to early February (XOM, CVX, COP, EOG, OXY and the refiners). Until then, December 2027 capex and production guidance releases are the main company catalysts.
+- **Reported in the last ~24h:** None among the oil & gas watchlist or sector peers. The FMP earnings calendar for Dec 8–16 contains no E&P, integrated, services, midstream, refining or drilling names.
+- **Reporting today (Dec 9):** None in the sector.
+- **Upcoming (next 7 days, through Dec 16):** None in the sector. This is the usual mid-December lull between Q3 and Q4 reporting.
+- **When the big names report:** Q4 season typically starts in the second half of January. Services (SLB, HAL, BKR) and KMI usually report first, around Jan 20–25. XOM, CVX, PSX, VLO and MPC follow in late January, and most large E&Ps (COP, EOG, DVN, FANG, OXY) report in early to mid February. Confirm exact dates as they're announced.
 
 ## Today's movers
 
-*Monday Dec 7 session. FMP live quotes worked again, so these are real 1-day % changes. Every watchlist name closed flat or lower.*
+*Live quote endpoints are gated on the FMP Starter plan. Moves below are derived from daily closes returned by FMP's 200-day SMA endpoint (Dec 8 close vs Dec 7 close) for the priced subset of 18 stocks and 3 ETFs.*
 
-- **Best (least negative):** OXY **0.00%** ($54.56) · XOM **−0.09%** ($162.15) · CVX **−0.13%** ($212.04)
-- **Worst:** BKR **−2.51%** ($47.68) · SLB **−2.23%** ($47.35) · MPC **−1.57%** ($370.30) (VLO −1.53% and FANG −1.21% next)
-- **ETFs:** XLE −0.67% · XOP −0.66% · XES **−2.40%**. Services led the decline again. XES is ~15% below its 200-day, and XOP is ~2.6% below its own. XLE is still ~4% above its 200-day, held up by the majors.
-- **Data note:** FMP's ET (Energy Transfer) quote is still stale (last updated mid-October), so ET is excluded from movers. HES was removed after Chevron's acquisition.
+**Top gainers**
+1. **TRGP** +1.70% ($314.63), Permian midstream strength
+2. **LNG** +1.63% ($325.79), tracking record LNG feedgas and the gas bounce
+3. **SLB** +1.63% ($48.12), services bid (XES +1.1%)
+
+**Top decliners**
+1. **MPC** –2.22% ($362.08), refiners under pressure
+2. **VLO** –1.35% ($346.19)
+3. **PSX** –1.22% ($247.11)
+
+*Data note:* **ET (Energy Transfer)** returned "not_found" from FMP today. It is treated like HES and excluded from the movers until its data returns.
 
 ## Stocks to watch
 
-- **BKR:** Worst performer on the day and ~19% below its 200-day. The services de-rating continues as the market prices in flat 2027 upstream spend.
-- **SLB / HAL:** Services weakness is spreading. SLB is ~8% and HAL ~12% below their 200-day averages, with no Q4 prints until mid-to-late January.
-- **MPC / VLO:** Refiners fell ~1.5% as ULSD dropped 2.7%. Both are ~9–11% below their 50-day averages, so watch diesel cracks.
-- **OXY:** Flat on a down day and still the cheapest name in today's screen (below).
-- **LNG:** Down 1.2% but still near its 52-week high ($330.73). It is worth watching against the weak Henry Hub tape and the strong LNG feedgas.
+- **MPC / VLO / PSX** — Refiners led the downside, and the "war premium" in cracks is fading. Watch whether margins hold as crude falls.
+- **LNG** — Record feedgas plus the Hormuz LNG-tanker incident make it the cleanest play on global gas tightness.
+- **OXY** — It trades below its 200-day while having the lowest EV/EBITDA in the screen, and as an oil-levered E&P it is the most exposed to the four-day crude slide.
+- **BKR / HAL** — Services stocks bounced but remain far below their 200-day averages (BKR –18%, HAL –11%). Watch whether this is a turn or a relief rally.
+- **XOP vs XLE** — The E&P ETF is about 3% under its 200-day while XLE is about 4% above it. The divergence shows how much the majors and midstream are carrying the sector.
 
 ## Screen idea
 
-**OXY** is about **4.9% below its 200-day average** ($54.56 vs $57.36). It has the **lowest TTM EV/EBITDA (4.2x)** of the below-200-day group: DVN 6.0x, FANG 7.8x, HAL 8.0x, EPD 10.6x. Its free-cash-flow yield is ~12% and net debt/EBITDA is ~0.5x. One caveat: a tax-burden ratio above 1 suggests one-off items in TTM earnings, so the multiple may flatter. Seven watchlist names sit below their 200-day (OXY, DVN, FANG, SLB, HAL, BKR, EPD), and DVN is the runner-up on value. *Educational screen output, not a recommendation.*
+Names below their 200-day average were OXY, DVN, FANG, SLB, HAL, BKR and EPD. Among the five cheapest-looking, TTM EV/EBITDA was: **OXY 4.2x**, DVN 6.0x, FANG 7.8x, HAL 8.0x and SLB 11.2x.
+
+**Screen idea: OXY.** It trades at $54.42, about 5% below its 200-day ($57.38), on about 4.2x TTM EV/EBITDA with a roughly 12% FCF yield. That is the best combination of below-trend price and low multiple in the group. The trade-off is that it has the highest sensitivity to the oil price at a time when OPEC+ and the IEA are signalling surplus. This is an educational screen, not a recommendation.
 
 ---
-Sources: [Rigzone — Oil falls as supply recovery outweighs attacks (Dec 7)](https://www.rigzone.com/news/oil_falls_as_supply_recovery_outweighs_attacks-07-dec-2026-185258-article) · [The Circuitry — WTI $81.59 / Brent $89.89](https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8159-and-brent-at-8989) · [Futures & Options market report, Dec 7 (oil, natgas, products, EIA)](https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-for-a-third-day-as-a-surplus-outlook-erases-an-early-tanker-attack-gain-dec-7-2026/) · [NGI](https://naturalgasintel.com/) · [Oil & Gas 360 — M&A](https://www.oilandgas360.com/tag/mergers-acquisitions/) · [Offshore — Chevron/Beacon reports](https://www.offshore-mag.com/regional-reports/us-gulf-of-mexico/news/55419691/reports-chevron-to-acquire-majority-stake-in-beacon-offshore-energy) · FMP (quotes, key-metrics-ttm, earnings calendar)
+Sources: [HDFC Sky – Oil prices Dec 8, 2026](https://hdfcsky.com/news/brent-crude-oil-price-today-december-8-2026-brent-slips-below-90-as-supply-glut-looms) · [Trading Economics – Natural gas](https://tradingeconomics.com/commodity/natural-gas) · [CMB News – Futures curve turns bearish](https://commodity-board.com/crude-oil-curve-turns-more-bearish-as-surplus-signals-build) · [World Oil – OPEC+ keeps December quotas](https://worldoil.com/news/2026/11/1/opec-subgroup-keeps-oil-production-quotas-unchanged-for-december/) · [MyAllies – Goldman on PSX/MPC](https://news.apps.myallies.com/article/635593/goldman-sachs-upgrades-phillips-66-to-buy-while-downgrading-marathon-petroleum) · FMP (SMA closes, key-metrics-ttm, earnings calendar)
