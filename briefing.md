@@ -1,67 +1,63 @@
-# Tuesday, December 1, 2026
+# Oil & Gas Briefing — Tuesday, December 29, 2026
 
-*This is an educational market summary, not investment advice. It was written early Tuesday before the US open, so equity and ETF figures are **Monday Nov 30 closes** from FMP. Crude prices are Monday settlements.*
+*Prices are from Monday's US close (Dec 28). This was written before Tuesday's trading got going, so there is no Tuesday price action here. Educational only, not investment advice.*
 
 ## Market
 
-**Crude closed out its worst month in years.** On Monday, January WTI settled at **$82.40** (−$0.68) and January Brent, which expired that day, settled at **$95.66** (+$0.22). WTI fell nearly 21% in November, its largest monthly drop since March 2020. Brent fell more than 18%. That ends four straight monthly gains that had taken Brent to about $117 at the end of October, when fears of escalation in the US-Israel war with Iran peaked. The main bearish driver is that Middle East exports have recovered: Kpler says Gulf crude exports reached about 15 mb/d in September and October, the highest since February. Forecasters are now looking at a surplus. The IEA sees a glut starting in Q4. Rystad puts the Q1 2027 surplus at about 3.8 mb/d, and the EIA sees about 4 mb/d in 2027, rising to 5.6 mb/d if Hormuz fully reopens. Prices are still being held up by attacks on tankers in Hormuz (UKMTO issued 28 warnings in November) and by Houthi strikes on Saudi sites, including Jeddah port and Ras Tanura. The Brent–WTI spread is still unusually wide at about $13. February Brent, now the front month, was trading near $91.7, which means the curve slopes downward into Q1.
+**Crude:** Oil fell even though the US bombed military sites in Havana. February WTI settled down 1.3% at $79.89, back below $80, and February Brent fell 0.7% to $90.15. Both jumped about $1 on the Cuba news, then gave it back: Cuba is a net oil importer, so supply was not directly at risk. The more active March Brent contract was at $87.99. February Brent expires Wednesday, so expect screens to jump about $2 lower on the roll.
 
-**OPEC+ "buys time."** At its Nov 29 meeting the group rolled over its Q1 2027 targets. It deferred 2027 baselines to the June 6, 2027 ministerial meeting "or earlier," and endorsed the capacity review as the reference for those baselines. Iraq, which says it can produce 5.2 mb/d, and Kazakhstan are disputing their assessments, and Iraq is reportedly considering freezing its OPEC membership. That is the cohesion risk to watch now that the UAE has left. Rystad's view: "The oil market will not wait."
+**Drivers:** A stronger dollar, thin holiday trading and expectations of a 2027 glut outweighed the geopolitics. Washington has proposed direct talks, but Iran's foreign minister says there is "no serious negotiating track" and that Hormuz will not reopen fully until Tehran's demands are met. Iran also reported more tankers on fire in the strait. Trump warned of further strikes on Cuba, which puts Caribbean and US Gulf shipping on the watch list.
 
-**Natural gas:** NYMEX January (NGF27) traded down about 1.7%, near **$3.43/MMBtu**, early Monday. The 50-day average is about $3.67. Weather models moved away from a broad cold outbreak, and a strong El Niño is weakening the winter demand outlook. Production is above 112 Bcf/d. Record LNG feedgas, about 21–22 Bcf/d, is still the main support. The last EIA report showed a 24 Bcf draw, taking storage to 3,858 Bcf.
+**Natural gas:** This was the day's big move. January Henry Hub plunged 13.3% to settle below $3/MMBtu (from $3.444), its largest one-day drop in 10 months. February traded near $2.75, down about 12%. Causes: a warm early-January forecast, record output (115.8 Bcf/d) and storage 227 Bcf above the five-year average. Record LNG feedgas (about 20.6 Bcf/d) did not help. January expires today; EIA storage is due Thursday, with an early estimate of a 94 Bcf draw against a 112 Bcf norm.
 
-**Company headlines:** There was no new major M&A or earnings news. Refiners led on Monday, with MPC +3.3% and VLO +3.1%, and refiners have reported very strong Q3 margins (VLO's was $39/bbl). XOM finished November down about 14.5% from its record of $187.25 on Oct 30, without missing earnings. Chevron's ~$5B Beacon Offshore (Gulf of Mexico) deal is still the open M&A story.
+**OPEC+:** Nothing new. Delegates say Q1 targets are unchanged, but no 2027 quotas or next meeting of the core seven have been published. The next ministerial is June 6.
+
+**Companies:** Devon chairman Tom Jorden will retire from the board at the 2027 annual meeting. Baker Hughes set its Q4 date. No major new deals found.
 
 ## Earnings
 
-**(a) Reported in the last ~24h (Mon Nov 30, FMP actuals):**
+Still the quietest stretch of the quarter. The FMP calendar for Dec 28 – Jan 5 shows **no watchlist name or listed sector peer reporting**.
 
-- **Pyxis Tankers (PXS): BEAT.** EPS was $0.37 against an estimate of $0.24, and revenue was $12.2M against $11.15M.
-- **Heidmar (HMR): BEAT.** EPS was $0.12 against an estimate of $0.08. Revenue actual has not been posted yet; the estimate was $20.3M.
-- **Nordic American Tankers (NAT): MISS.** EPS was $0.12 against an estimate of $0.20. Revenue actual has not been posted; the estimate was $70.4M.
-- **Castor Maritime (CTRM):** EPS was −$0.09. There was no estimate. **Toro (TRCGF):** EPS was −$0.01, with no estimate.
-- **RGC Resources (RGCO, gas utility)** (EPS est. $0.245) and **ENSERVCO (ENSV)** (EPS est. −$0.03): no actuals posted yet.
-- No marquee names reported, so no guidance color is needed. KMI is not in this window.
+- **Reported (last 24h):** none, so no beat/miss tags.
+- **Reporting today (Dec 29):** none.
+- **Upcoming (Dec 30 – Jan 5):** none.
+- **Just outside the window, Q4 season:**
 
-**(b) Reporting today (Tue Dec 1):** No oil and gas names are on the FMP calendar.
+| Date | Names (EPS estimate) | Status |
+|---|---|---|
+| Jan 20 | KMI ($0.38) | FMP date, not confirmed |
+| Jan 22 | SLB ($0.74) | Confirmed by company |
+| Jan 26 | HAL ($0.63) | Confirmed by company |
+| Jan 27 (after close) | BKR ($0.68) | **New: confirmed Monday**; call Jan 28. FMP still shows Jan 25 |
+| Jan 28 | VLO ($17.27) | Confirmed by company |
+| Jan 29 | XOM ($3.94), CVX ($5.43) | FMP date, not confirmed; another source lists XOM on Jan 28 |
+| Feb 2 | MPC ($23.50), PSX ($10.00), EPD ($0.78) | FMP date, not confirmed |
+| Feb 4 | COP ($3.58) | Confirmed by company |
+| Feb 9 | WMB ($0.62) | FMP date, not confirmed |
 
-**(c) Upcoming (next 7 days, Dec 2–8):**
+The MPC estimate on FMP rose from $19.27 to $23.50 since yesterday's briefing. EOG, OXY, DVN and FANG do not appear on the FMP calendar through Feb 12.
 
-- **Wed Dec 2:** PermRock Royalty Trust (PRT): EPS est. $0.086, revenue est. $4.9M.
-- **Thu Dec 3:** REX American Resources (REX, ethanol/renewable fuels): EPS est. $0.53, revenue est. $206.5M.
-- **Fri Dec 4:** KNOT Offshore Partners (KNOP, shuttle tankers): EPS est. $0.07, revenue est. $94.4M.
-- **Dec 7–8:** No oil and gas names are scheduled.
+## Today's movers (Mon Dec 28)
 
-**Majors and large E&Ps:** None report in this window. Q4 season starts around mid-January with SLB, HAL, BKR and KMI. XOM, CVX, COP and most large E&Ps follow in late January to early February.
+Eleven of the 18 priced watchlist names rose, seven fell. Oil-weighted majors gained despite weaker crude, while gas pipelines slipped. Movers come from live FMP quotes.
 
-## Today's movers
-
-These are Monday Nov 30 1-day changes. FMP live quote endpoints are gated on the Starter plan, so the moves were **derived from daily closes returned by the technicalIndicators 200-day SMA endpoint** for the priced subset: 18 stocks plus 3 ETFs.
-
-**Up:**
-
-- **TRGP:** +3.3%, to $289.83.
-- **MPC:** +3.3%, to $371.64.
-- **VLO:** +3.1%, to $339.65.
-
-**Down:**
-
-- **SLB:** −0.4%, to $49.42.
-- **KMI:** −0.3%, to $31.98.
-- **CVX:** −0.2%, to $211.99. Only these three closed lower.
-
-**ETFs:** XLE +0.9% ($62.22), XOP +1.2% ($171.99), XES +1.2% ($98.68).
-
-**Data note:** **ET (Energy Transfer)** returned "not_found" from FMP today. It has been dropped from this run, the same way HES was, and won't be retried.
+- **Biggest gainers:** **CVX +1.7%** ($213.21), **COP +1.0%** ($137.63), **OXY +1.0%** ($53.06). No company-specific catalyst found for CVX.
+- **Biggest decliners:** **KMI −0.9%** ($33.76), **WMB −0.8%** ($74.21), **DVN −0.4%** ($43.41).
+- **Off the watchlist, much bigger moves:** gas producers fell with Henry Hub: **EXE −4.4%** ($82.36), **EQT −3.6%** ($46.99), **AR −3.1%** ($33.15).
+- **ETFs:** XLE +0.4% ($62.30), XOP −0.3% ($164.39), XES +0.4% ($99.55). XLE is 3.1% above its 200-day; XOP and XES are 6.2% and 12.1% below theirs.
+- **Data note:** ET is excluded because FMP's quote has been frozen since Oct 16, probably because its listing moved to the Texas Stock Exchange. Treat the dashboard's ET figure as stale. HES remains removed after the Chevron acquisition.
 
 ## Stocks to watch
 
-- **OXY:** It trades about 3.6% below its 200-day average, at the lowest EV/EBITDA in the screen (about 4.3x), and is the most leveraged to a WTI rebound.
-- **VLO / MPC:** Refiners are leading as margins stay elevated. Watch for any fade in diesel cracks after September's record.
-- **XOM:** It fell 14.5% in November while fundamentals held. The $1.07 dividend is payable Dec 10. It is a test of whether the selloff has gone too far.
-- **BKR:** It is the furthest below its 200-day in the group (about −19%), so it is the services name to watch for a turn if 2027 activity guidance firms.
-- **LNG:** Record feedgas supports it, and it sits about 17% above its 200-day. It is a hedge if the oil glut deepens while gas exports hold.
+- **EQT (peer):** Only 3.7% above its 52-week low ($45.33) after the gas selloff; Thursday's storage report is the next test.
+- **LNG:** Barely moved (−0.1%) while gas collapsed. Feedgas is at a record and cheaper Henry Hub lowers input cost; shares are 5.0% below their 52-week high.
+- **CVX:** Led the watchlist on a down day for crude; 7.1% above its 200-day.
+- **WMB / KMI:** Slipped as gas fell, though both remain above their 200-day averages. KMI is the first watchlist name due to report.
+- **BKR:** Q4 date now set for Jan 27; it is the furthest below its 200-day on the watchlist (−16.2%).
 
 ## Screen idea
 
-**Occidental (OXY)** combines a price below its 200-day average (close $55.13 against an SMA of $57.20, −3.6%) with the cheapest TTM EV/EBITDA of the five below-200-day names checked: **4.3x**, against DVN 6.1x, FANG 7.9x, HAL 8.2x and BKR 12.1x. It also has a free cash flow yield of about 12% and net debt/EBITDA of about 0.5x. The risk is that it is the most exposed to a crude glut. This is an educational screen, not a recommendation.
+**OXY** still best combines "below the 200-day" with "low EV/EBITDA": $53.06, 7.3% under its 200-day ($57.23), on **4.1x TTM EV/EBITDA** with a 12.6% free cash flow yield. The catch is its high sensitivity to oil prices with WTI back under $80 and a 2027 surplus expected. Others below their 200-day: DVN 6.0x, FANG 7.6x (its trailing figures likely do not yet reflect the Double Eagle deal), HAL 8.0x, SLB 11.1x, BKR 12.2x. *Educational screen, not a recommendation.*
+
+---
+Sources: [CNBC – Oil shakes off Cuba strike](https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html) · [Rigzone/Bloomberg – Crude falls](https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article) · [Business Recorder/Reuters – Cuba strike and Iran talks](https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba) · [crudeoilprice.org – Brent expiry](https://crudeoilprice.org/oil-price-history/2026/december/) · [Energy Intelligence – Natgas dives](https://www.energyintel.com/000001a2-be8a-d6b6-a3eb-fffed94e0000) · [TradingNews – February gas, storage, feedgas](https://www.tradingnews.com/news/natural-gas-price-forecast-february-futures-sink-11-9-to-2-754-2-60-floor-3-10-usd-target) · [CNBC – OPEC+ Nov 29](https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html) · [Admiral Markets – OPEC+ calendar](https://admiralmarkets.com/analytics/traders-blog/oil-price-forecast-january-2027) · [Devon – Jorden to retire](https://www.globenewswire.com/news-release/2026/12/28/3427862/0/en/devon-energy-announces-chairman-tom-jorden-to-retire-from-board.html) · [Baker Hughes – Q4 date](https://www.globenewswire.com/news-release/2026/12/28/3427664/0/en/baker-hughes-announces-dates-for-fourth-quarter-and-full-year-2026-earnings-release-and-webcast.html) · [Valero – Q4 date](https://finviz.com/news/428684/valero-energy-corporation-to-announce-fourth-quarter-and-full-year-2026-earnings-results-on-january-28-2027) · [ConocoPhillips – Q4 date](https://www.morningstar.com/news/business-wire/20261217838671/conocophillips-to-hold-fourth-quarter-earnings-conference-call-on-thursday-feb-4) · [SLB – Q4 date](https://investorcenter.slb.com/news-releases/news-release-details/slb-announces-date-fourth-quarter-and-full-year-2026-results) · [Halliburton – Q4 date](https://ir.halliburton.com/news-releases/news-release-details/halliburton-fourth-quarter-2026-earnings-conference-call) · [Bullstory – XOM date](https://bullstory.io/en/stocks/xom/earnings/2026-q4) · [Energy Transfer – TXSE move](https://ir.energytransfer.com/news-releases/news-release-details/energy-transfer-transfer-stock-exchange-listings-texas-stock) · Data: FMP quotes, key-metrics-ttm, earnings-calendar.

@@ -1,42 +1,42 @@
 # VLO Crack-Spread Trading Model
 
-**Data through 2026-11-30** · 1974 bars · generated 2026-12-01 06:08 UTC
+**Data through 2026-12-28** · 1993 bars · generated 2026-12-29 04:58 UTC
 
 > Long-only refinery-margin mean reversion on Valero. Buy when the de-RINs Profit Index is statistically high *and* rising; exit after three consecutive signal-free sessions. **Signal is read off the previous session's close; the position is filled at the next morning's open.**
 
 ---
 
-## Live signal — 2026-11-30
+## Live signal — 2026-12-28
 
 | | |
 |---|---|
 | Signal | 🔴 short condition — *not traded, long only* |
 | Position | **FLAT** |
 | Last trade | 2026-10-14 @ $459.79 → 2026-10-19 @ $445.76 · 3 bars · **-3.19%** (expire) |
-| VLO close | **$339.65** |
-| VLO open | $333.45 |
-| Profit Index | **19.17** $/bbl (RBOB -5.48 · HO 43.83) |
-| Z-score | **-2.37** (entry > +1.0) — fail |
-| Momentum (30d) | **-24.85** $/bbl (entry > +0.5) — fail |
-| Distance to signal | next bar's PI must reach **43.72** from 19.17 — momentum leg binds (z leg 39.93, momentum leg 43.72) |
-| Crack → VLO linkage | 0.28 (120d corr, diagnostic only) |
+| VLO close | **$366.07** |
+| VLO open | $368.00 |
+| Profit Index | **16.99** $/bbl (RBOB 1.39 · HO 32.60) |
+| Z-score | **-1.56** (entry > +1.0) — fail |
+| Momentum (30d) | **-17.74** $/bbl (entry > +0.5) — fail |
+| Distance to signal | next bar's PI must reach **35.13** from 16.99 — momentum leg binds (z leg 28.41, momentum leg 35.13) |
+| Crack → VLO linkage | 0.30 (120d corr, diagnostic only) |
 
 ## Last 10 sessions
 
-Profit Index `█▇▆▆▅▅▄▃▂▁`  33.21 → 19.17
+Profit Index `▆▆██▇▇▆▆▁▂`  20.26 → 16.99
 
 | Date | Open | Close | Profit Index | RBOB | HO | z | Momentum | Signal |
 |---|---:|---:|---:|---:|---:|---:|---:|:--:|
-| 2026-11-13 | 378.75 | 379.83 | 33.21 | 0.09 | 66.33 | -1.48 | -7.91 | · |
-| 2026-11-16 | 373.82 | 369.73 | 31.35 | 0.05 | 62.65 | -1.77 | -11.34 | · |
-| 2026-11-17 | 372.94 | 363.77 | 29.79 | -0.94 | 60.53 | -1.91 | -13.50 | · |
-| 2026-11-18 | 360.57 | 343.70 | 28.61 | -1.51 | 58.73 | -1.96 | -16.18 | · |
-| 2026-11-19 | 342.09 | 338.46 | 28.03 | -1.21 | 57.26 | -1.93 | -19.73 | · |
-| 2026-11-20 | 336.34 | 334.18 | 27.51 | -1.23 | 56.25 | -1.86 | -16.99 | · |
-| 2026-11-23 | 337.74 | 329.40 | 24.87 | -1.41 | 51.14 | -2.13 | -17.79 | · |
-| 2026-11-24 | 327.38 | 324.67 | 24.13 | -1.45 | 49.71 | -2.08 | -23.11 | · |
-| 2026-11-25 | 317.76 | 323.00 | 20.71 | -4.84 | 46.26 | -2.42 | -26.00 | · |
-| 2026-11-30 | 333.45 | 339.65 | 19.17 | -5.48 | 43.83 | -2.37 | -24.85 | · |
+| 2026-12-14 | 334.71 | 331.09 | 20.26 | 3.25 | 37.26 | -1.49 | -14.04 | · |
+| 2026-12-15 | 327.54 | 327.20 | 20.84 | 3.66 | 38.02 | -1.30 | -13.99 | · |
+| 2026-12-16 | 330.23 | 333.48 | 22.06 | 4.65 | 39.46 | -1.02 | -11.94 | · |
+| 2026-12-17 | 337.92 | 347.49 | 22.15 | 3.59 | 40.71 | -0.95 | -15.59 | · |
+| 2026-12-18 | 352.16 | 357.36 | 21.32 | 2.78 | 39.86 | -1.03 | -14.16 | · |
+| 2026-12-21 | 357.83 | 360.98 | 21.04 | 2.97 | 39.11 | -1.03 | -14.55 | · |
+| 2026-12-22 | 364.00 | 365.69 | 20.52 | 1.12 | 39.91 | -1.07 | -14.67 | · |
+| 2026-12-23 | 362.20 | 367.29 | 20.42 | 3.31 | 37.53 | -1.04 | -15.39 | · |
+| 2026-12-24 | 365.00 | 365.52 | 16.45 | 0.73 | 32.16 | -1.74 | -17.78 | · |
+| 2026-12-28 | 368.00 | 366.07 | 16.99 | 1.39 | 32.60 | -1.56 | -17.74 | · |
 
 ## Performance
 
@@ -44,9 +44,9 @@ Locked window (2022-07-01 onward), **next-day-open fill**, costs 7 bps per side:
 
 | | Strategy | Buy & hold |
 |---|---:|---:|
-| Compound return | **+228.7%** | +214.5% |
-| CAGR | **+30.9%** | +29.6% |
-| Sharpe | **1.39** | 0.90 |
+| Compound return | **+228.7%** | +239.0% |
+| CAGR | **+30.3%** | +31.2% |
+| Sharpe | **1.38** | 0.94 |
 | Annualised vol | 21% | 36% |
 | Max drawdown | **-17.8%** | -42.9% |
 | Win rate | 60.6% | — |
@@ -57,12 +57,12 @@ Locked window (2022-07-01 onward), **next-day-open fill**, costs 7 bps per side:
 
 | Window | Period | Sharpe | Compound | Max DD | Trades |
 |---|---|---:|---:|---:|---:|
-| **doc** | in-sample, the locked window | **1.39** | +229% | -18% | 33 |
+| **doc** | in-sample, the locked window | **1.38** | +229% | -18% | 33 |
 | **oos** | out-of-sample 2019-02 to 2022-06 | **1.02** | +146% | -28% | 32 |
-| **live** | live regime | **1.42** | +196% | -18% | 28 |
-| **full** | all history | **1.18** | +709% | -28% | 65 |
+| **live** | live regime | **1.41** | +196% | -18% | 28 |
+| **full** | all history | **1.17** | +709% | -28% | 65 |
 
-Worst window Sharpe: **1.02**. `oos` is the only window disjoint from the one the parameters were chosen on. Circular-shift placebo on the open fill: **p = 0.021**.
+Worst window Sharpe: **1.02**. `oos` is the only window disjoint from the one the parameters were chosen on. Circular-shift placebo on the open fill: **p = 0.021** (2026-10-14 run).
 
 ## Recent trades
 
@@ -91,7 +91,7 @@ direction  long only        execution  NEXT-DAY OPEN
 cost       7 bps per side
 ```
 
-**Data integrity checks run on every refresh:** de-RINs reconstruction asserted against the workbook (worst diff 0.0e+00); RVO outlier quarantine (|ΔRVO| > 0.15); permanent archive union with cell-wise precedence so the panel can only grow; date-aligned revision check against the prior panel; open-price coverage check.
+**Data integrity checks run on every refresh:** de-RINs reconstruction asserted against the workbook (worst diff 0.0e+00); RVO outlier quarantine (|ΔRVO| > 0.15, 0 bars this run); permanent archive union so the panel can only grow; date-aligned revision check against the prior panel (1 restated cells this run).
 
 ### Caveats
 
@@ -103,4 +103,4 @@ cost       7 bps per side
 
 ---
 
-*Generated by `mkmd.py` from `engine5.py`. Numbers match the interactive dashboard by construction — both read the same panel.*
+*Generated by `vlo_refresh.py`. Headline numbers are cross-checked against the interactive dashboard's tiles.*
