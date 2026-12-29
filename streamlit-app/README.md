@@ -1,31 +1,94 @@
-# Oil & Gas Equity Monitor — Streamlit app
+# EQT Hybrid Strategy
 
-A live dashboard over 385 oil & gas names: price screen, peer valuation, historical
-valuation, technical analysis (candles + MA/EMA/RSI/MACD/OBV/support-resistance),
-crude/nat-gas correlation with a 5-year price-ratio, news, sector return bars, and a
-recommendation screen. Data from Financial Modeling Prep (FMP) `/api/v3` (Starter-friendly).
+A rules-based two-regime strategy on **EQT Corporation (NYSE: EQT)** driven by Henry Hub natural gas prices. Backtested daily from January 2016 to 28 December 2026 (~2,700 observations).
 
-## Run locally
+---
+
+## Strategy in brief
+
+| Regime | Rule | Transaction cost |
+|--------|------|-----------------|
+| **Seasonal (Dec → May)** | Buy last trading day of December; sell last trading day of May | 0.40% round-trip |
+| **Off-season Z-score (Jun → Nov)** | Enter when HH M2-aware 20-day Z-score < −0.25 AND 1-day HH momentum < −$0.20; exit after 10 consecutive days without signal | 0.20% per side |
+
+The two regimes never overlap. Open Z-score trades are closed at the seasonal entry date.
+
+---
+
+## Performance (2016 – 28 Dec 2026)
+
+| Metric | **EQT Hybrid** | EQT B&H |
+|--------|---------------|---------|
+| Total Return | **+421%** | +62% |
+| Annualised Sharpe | **0.576** | 0.329 |
+| Max Drawdown | −63% | −89% |
+
+---
+
+## Project layout
+
 ```
+EQT Hybrid Strategy/
+├── streamlit-app/
+│   ├── app.py                  ← standalone Streamlit app (single tab)
+│   ├── eqt_hybrid_tab.py       ← tab module (import into any multi-tab app)
+│   ├── requirements.txt
+│   ├── .streamlit/
+│   │   └── secrets.toml
+│   └── data/
+│       ├── hh eqt.xlsx         ← place your HH M1/M2/EQT data file here
+│       └── hh_eqt_archive.csv  ← every day ever seen; the xlsx is fixed-row and drops its oldest day
+├── public-website/
+│   └── eqt_hybrid_dashboard.html  ← standalone dark-theme HTML dashboard
+└── docs/
+    └── eqt_strategy.md         ← full strategy documentation
+```
+
+---
+
+## Quick start
+
+### Run locally
+```bash
+cd streamlit-app
 pip install -r requirements.txt
-# option A: put your key in .streamlit/secrets.toml  (FMP_API_KEY = "xxxx")
-# option B: just run and paste the key in the sidebar
+# Copy your data file:
+cp "path/to/hh eqt.xlsx" data/
 streamlit run app.py
 ```
 
-## Deploy to Streamlit Community Cloud (free, gives a *.streamlit.app URL)
-1. Push this `streamlit-app/` folder to a **public GitHub repo** (files: app.py, universe.py,
-   requirements.txt, .streamlit/config.toml).  Do NOT commit your real secrets.toml.
-2. Go to https://share.streamlit.io → **New app** → pick your repo/branch and set
-   **Main file path** = `app.py` (or `streamlit-app/app.py` if the folder is nested).
-3. Click **Advanced settings → Secrets** and add:
-   ```
-   FMP_API_KEY = "your_fmp_api_key_here"
-   ```
-4. **Deploy**. You'll get a URL like `https://your-app-name.streamlit.app`.
+### Deploy to Streamlit Cloud
+1. Push this folder to a GitHub repo
+2. Go to share.streamlit.io → New app → point to `streamlit-app/app.py`
+3. Add your data file path or use the sidebar uploader (no file = uploader mode)
 
-## Notes
-- Runs server-side, so there are no browser CORS issues.
-- Uses your FMP key; the same Starter-plan limits apply (per-symbol commodity *history*
-  is gated, so the crack spread is shown as a live spot value only).
-- Educational tool, not investment advice.
+### Add to an existing multi-tab app
+```python
+import eqt_hybrid_tab
+
+with tab:
+    eqt_hybrid_tab.render_eqt_hybrid(xlsx_path="data/hh eqt.xlsx")
+```
+
+### Standalone HTML dashboard
+Open `public-website/eqt_hybrid_dashboard.html` directly in any browser — no server needed. Backtest data is embedded as JavaScript constants.
+
+---
+
+## Data file format
+
+The tab expects an Excel workbook with a sheet named **HH EQT** containing:
+
+| Column | Content |
+|--------|---------|
+| E (col 5) | M1 date |
+| F (col 6) | M1 price (Henry Hub front-month) |
+| H (col 8) | M2 price (Henry Hub second-month) |
+| K (col 11) | EQT date |
+| L (col 12) | EQT adjusted close |
+
+---
+
+## Disclaimers
+
+Backtest results are hypothetical and do not reflect actual trading. Transaction costs are estimates; slippage is not modelled. Past performance does not guarantee future results. This is not investment advice.

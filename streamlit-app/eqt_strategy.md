@@ -2,7 +2,7 @@
 
 **Ticker:** EQT Corporation (NYSE: EQT)  
 **Universe:** US natural gas E&P  
-**Backtest:** Jan 2016 – Oct 2026 (daily, ~2,700 observations)
+**Backtest:** Jan 2016 – 28 Dec 2026 (daily, ~2,700 observations)
 
 ---
 
@@ -35,12 +35,12 @@ Open Z-score trades are closed at the seasonal entry date. The two regimes never
 
 ---
 
-## Performance (2016–Oct 2026)
+## Performance (2016 – 28 Dec 2026)
 
 | Metric | Hybrid | EQT B&H |
 |--------|--------|---------|
-| Total Return | **+482%** | +81% |
-| Annualised Sharpe | **0.608** | 0.353 |
+| Total Return | **+421%** | +62% |
+| Annualised Sharpe | **0.576** | 0.329 |
 | Max Drawdown | −63.0% | −88.5% |
 
 ### Annual Returns
@@ -57,7 +57,7 @@ Open Z-score trades are closed at the seasonal entry date. The two regimes never
 | 2023 | +3.1% | +21.5% |
 | 2024 | +27.0% | +18.5% |
 | 2025 | +5.9% | +13.2% |
-| 2026 YTD | +11.3% | −1.9% |
+| 2026 YTD | −0.3% | −12.1% |
 
 ---
 
@@ -70,10 +70,10 @@ Open Z-score trades are closed at the seasonal entry date. The two regimes never
 | SPY B&H | +361% | 0.894 | −34% |
 | AMZN B&H | +705% | 0.754 | −56% |
 | VLO B&H | +808% | 0.711 | −72% |
-| **EQT Hybrid** | **+482%** | **0.608** | **−63%** |
-| EQT B&H | +81% | 0.336 | −89% |
+| **EQT Hybrid** | **+421%** | **0.576** | **−63%** |
+| EQT B&H | +62% | 0.329 | −89% |
 
-The hybrid nearly doubles EQT's Sharpe ratio and cuts max drawdown from 89% to 63%.
+The hybrid lifts EQT's Sharpe ratio by about 75% (0.576 vs 0.329) and cuts max drawdown from 89% to 63%.
 
 ---
 
